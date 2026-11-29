@@ -1,0 +1,12 @@
+File, Brand, Sex
+test001, XXX, ZZZ
+test002, XXX, ZZZ
+test003, XXX, ZZZ
+...
+test100, XXX, ZZZ
+
+
+==============================
+XXX = {Adidas Nike Converse}
+ZZZ = {1   2}     1: man  2: woman
+
