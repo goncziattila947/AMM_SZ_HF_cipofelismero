@@ -1,0 +1,16 @@
+{
+    "model": "EfficientNetV2B0_5Fold_Ensemble_TTA",
+    "input_size": [
+        240,
+        240
+    ],
+    "threshold_used": 0.49,
+    "test_accuracy": 0.6781609195402298,
+    "test_macro_f1": 0.643859649122807,
+    "test_roc_auc": 0.7,
+    "test_samples_count": 87,
+    "class_indices": {
+        "ferfi": 0,
+        "noi": 1
+    }
+}
